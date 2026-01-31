@@ -1,0 +1,32 @@
+# dependencies
+node_modules
+
+# build output
+dist
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+.vscode
+
+# local/secrets
+.env
+.env.*
+*.local
+.envrc
+
+# common secret files
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# allow committing examples
+!.env.example
+
+# atomgit-cli config (never commit user tokens)
+.atomgit-cli
