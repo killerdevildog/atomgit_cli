@@ -1,9 +1,9 @@
 # AtomGit CLI (amg)
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?logo=typescript)](https://www.typescriptlang.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-22+-green?logo=node.js)](https://nodejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![AtomGit](https://img.shields.io/badge/AtomGit-API%20v5-orange?logo=git)](https://atomgit.com)
+[![GitHub](https://img.shields.io/badge/GitHub-gh-181717?logo=github)](https://cli.github.com/)
+[![Codeberg](https://img.shields.io/badge/Codeberg-cb-2185D0?logo=codeberg)](https://codeberg.org)
+[![Radicle](https://img.shields.io/badge/Radicle-rad-6C4AB6?logo=git)](https://radicle.xyz/)
+[![AtomGit](https://img.shields.io/badge/AtomGit-amg-FF6B35?logo=git)](https://atomgit.com)
 
 > A command-line interface for AtomGit, inspired by [`gh`](https://cli.github.com/) (GitHub), [`cb`](https://codeberg.org) (Codeberg), and [`rad`](https://radicle.xyz/) (Radicle).
 
